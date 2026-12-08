@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it as below, and cite the articles
+  on the methods you use (see the README).
+type: software
+title: "etas: Epidemic-Type Aftershock Sequence (ETAS) model in Python"
+abstract: >-
+  A Python package for the Epidemic-Type Aftershock Sequence (ETAS) model:
+  estimation of the model parameters from an earthquake catalog,
+  simulation of synthetic catalogs and probabilistic forecasts, evaluation
+  of forecasts on test periods, and plots of the fit.
+authors:
+  - family-names: Mizrahi
+    given-names: Leila
+  - family-names: Schmid
+    given-names: Nicolas
+  - family-names: Han
+    given-names: Marta
+  - family-names: Stockman
+    given-names: Sam
+version: 4.1.0
+date-released: "2026-12-08"
+doi: 10.5281/zenodo.6583992
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.6583992
+    description: All versions of the software (Zenodo)
+repository-code: "https://github.com/lmizrahi/etas"
+license: MIT
+keywords:
+  - seismology
+  - earthquake forecasting
+  - ETAS
+  - aftershocks
+  - statistical seismology
